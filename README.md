@@ -1,4 +1,4 @@
-<video src="./sakura.mp4" width="100%" autoplay muted loop></video>
+<img src="./sakura.gif" width="100%" alt="Sakura" />
 
 ### 👨‍💻 About Me
 Bonjour, je suis étudiante ;3
